@@ -1,0 +1,156 @@
+[2026-07-09 21:23:18] TO: dnalor005@gmail.com
+SUBJECT: Fiók aktiválás - TutorBooking
+BODY:
+
+    <h2>Kedves Roland Simon!</h2>
+    <p>Köszönjük a regisztrációt a TutorBooking rendszerbe.</p>
+    <p>Kérjük aktiváld a fiókod az alábbi linkre kattintva:</p>
+    <p><a href='https://khl.stud.vts.su.ac.rs/activate.php?token=8ee9be84f1f48c8d1aced3af69b16c2c1d97c333f87f035f751c3175d7c9cb64'>https://khl.stud.vts.su.ac.rs/activate.php?token=8ee9be84f1f48c8d1aced3af69b16c2c1d97c333f87f035f751c3175d7c9cb64</a></p>
+    <p>Ha nem te regisztráltál, hagyd figyelmen kívül ezt az emailt.</p>
+    
+------------------------------------------------------------
+
+[2026-07-09 21:24:23] TO: dnalor005@gmail.com
+SUBJECT: Sikeres órafoglalás - BA098FE368
+BODY:
+
+    <h2>Kedves Roland Simon!</h2>
+    <p>Sikeresen lefoglaltad az órát.</p>
+    <ul>
+      <li><strong>Foglalási kód:</strong> BA098FE368</li>
+      <li><strong>Tanár:</strong> Kovács Anna</li>
+      <li><strong>Időpont:</strong> 2026-07-11T16:00</li>
+      <li><strong>Online terem:</strong> <a href='https://meet.jit.si/TutorBooking-BA098FE368'>https://meet.jit.si/TutorBooking-BA098FE368</a></li>
+    </ul>
+    <p>Lemondás legkésőbb 6 órával az óra előtt lehetséges.</p>
+    <p><strong>A foglalási kód egyben belépési link:</strong> <br>
+    <a href='https://khl.stud.vts.su.ac.rs/booking_view.php?code=BA098FE368'>https://khl.stud.vts.su.ac.rs/booking_view.php?code=BA098FE368</a></p>
+    
+------------------------------------------------------------
+
+[2026-07-09 21:24:23] TO: teacher1@khl.local
+SUBJECT: Sikeres órafoglalás - BA098FE368
+BODY:
+
+    <h2>Kedves Kovács Anna!</h2>
+    <p>Sikeresen lefoglaltad az órát.</p>
+    <ul>
+      <li><strong>Foglalási kód:</strong> BA098FE368</li>
+      <li><strong>Tanár:</strong> Roland Simon (diák)</li>
+      <li><strong>Időpont:</strong> 2026-07-11T16:00</li>
+      <li><strong>Online terem:</strong> <a href='https://meet.jit.si/TutorBooking-BA098FE368'>https://meet.jit.si/TutorBooking-BA098FE368</a></li>
+    </ul>
+    <p>Lemondás legkésőbb 6 órával az óra előtt lehetséges.</p>
+    <p><strong>A foglalási kód egyben belépési link:</strong> <br>
+    <a href='https://khl.stud.vts.su.ac.rs/booking_view.php?code=BA098FE368'>https://khl.stud.vts.su.ac.rs/booking_view.php?code=BA098FE368</a></p>
+    
+------------------------------------------------------------
+
+[2026-07-09 21:29:19] TO: student@khl.local
+SUBJECT: Sikeres órafoglalás - A2215A86C5
+BODY:
+
+    <h2>Kedves Teszt Diák!</h2>
+    <p>Sikeresen lefoglaltad az órát.</p>
+    <ul>
+      <li><strong>Foglalási kód:</strong> A2215A86C5</li>
+      <li><strong>Tanár:</strong> Kiss János</li>
+      <li><strong>Időpont:</strong> 2026-07-09T22:30</li>
+      <li><strong>Online terem:</strong> <a href='https://meet.jit.si/TutorBooking-A2215A86C5'>https://meet.jit.si/TutorBooking-A2215A86C5</a></li>
+    </ul>
+    <p>Lemondás legkésőbb 6 órával az óra előtt lehetséges.</p>
+    <p><strong>A foglalási kód egyben belépési link:</strong> <br>
+    <a href='https://khl.stud.vts.su.ac.rs/booking_view.php?code=A2215A86C5'>https://khl.stud.vts.su.ac.rs/booking_view.php?code=A2215A86C5</a></p>
+    
+------------------------------------------------------------
+
+[2026-07-09 21:29:19] TO: kiss.janos@khl.teacher.com
+SUBJECT: Sikeres órafoglalás - A2215A86C5
+BODY:
+
+    <h2>Kedves Kiss János!</h2>
+    <p>Sikeresen lefoglaltad az órát.</p>
+    <ul>
+      <li><strong>Foglalási kód:</strong> A2215A86C5</li>
+      <li><strong>Tanár:</strong> Teszt Diák (diák)</li>
+      <li><strong>Időpont:</strong> 2026-07-09T22:30</li>
+      <li><strong>Online terem:</strong> <a href='https://meet.jit.si/TutorBooking-A2215A86C5'>https://meet.jit.si/TutorBooking-A2215A86C5</a></li>
+    </ul>
+    <p>Lemondás legkésőbb 6 órával az óra előtt lehetséges.</p>
+    <p><strong>A foglalási kód egyben belépési link:</strong> <br>
+    <a href='https://khl.stud.vts.su.ac.rs/booking_view.php?code=A2215A86C5'>https://khl.stud.vts.su.ac.rs/booking_view.php?code=A2215A86C5</a></p>
+    
+------------------------------------------------------------
+
+[2026-07-09 21:45:42] TO: student@khl.local
+SUBJECT: Sikeres órafoglalás - C6B09E60A9
+BODY:
+
+    <h2>Kedves Teszt Diák!</h2>
+    <p>Sikeresen lefoglaltad az órát.</p>
+    <ul>
+      <li><strong>Foglalási kód:</strong> C6B09E60A9</li>
+      <li><strong>Tanár:</strong> Kovács Anna</li>
+      <li><strong>Időpont:</strong> 2026-07-09T21:50</li>
+      <li><strong>Online terem:</strong> <a href='https://meet.jit.si/TutorBooking-C6B09E60A9'>https://meet.jit.si/TutorBooking-C6B09E60A9</a></li>
+    </ul>
+    <p>Lemondás legkésőbb 6 órával az óra előtt lehetséges.</p>
+    <p><strong>A foglalási kód egyben belépési link:</strong> <br>
+    <a href='https://khl.stud.vts.su.ac.rs/booking_view.php?code=C6B09E60A9'>https://khl.stud.vts.su.ac.rs/booking_view.php?code=C6B09E60A9</a></p>
+    
+------------------------------------------------------------
+
+[2026-07-09 21:45:42] TO: teacher1@khl.local
+SUBJECT: Sikeres órafoglalás - C6B09E60A9
+BODY:
+
+    <h2>Kedves Kovács Anna!</h2>
+    <p>Sikeresen lefoglaltad az órát.</p>
+    <ul>
+      <li><strong>Foglalási kód:</strong> C6B09E60A9</li>
+      <li><strong>Tanár:</strong> Teszt Diák (diák)</li>
+      <li><strong>Időpont:</strong> 2026-07-09T21:50</li>
+      <li><strong>Online terem:</strong> <a href='https://meet.jit.si/TutorBooking-C6B09E60A9'>https://meet.jit.si/TutorBooking-C6B09E60A9</a></li>
+    </ul>
+    <p>Lemondás legkésőbb 6 órával az óra előtt lehetséges.</p>
+    <p><strong>A foglalási kód egyben belépési link:</strong> <br>
+    <a href='https://khl.stud.vts.su.ac.rs/booking_view.php?code=C6B09E60A9'>https://khl.stud.vts.su.ac.rs/booking_view.php?code=C6B09E60A9</a></p>
+    
+------------------------------------------------------------
+
+[2026-07-09 21:50:43] TO: student@khl.local
+SUBJECT: Sikeres órafoglalás - E15BFD8E25
+BODY:
+
+    <h2>Kedves Teszt Diák!</h2>
+    <p>Sikeresen lefoglaltad az órát.</p>
+    <ul>
+      <li><strong>Foglalási kód:</strong> E15BFD8E25</li>
+      <li><strong>Tanár:</strong> Kovács Anna</li>
+      <li><strong>Időpont:</strong> 2026-07-09T23:00</li>
+      <li><strong>Online terem:</strong> <a href='https://meet.jit.si/TutorBooking-E15BFD8E25'>https://meet.jit.si/TutorBooking-E15BFD8E25</a></li>
+    </ul>
+    <p>Lemondás legkésőbb 6 órával az óra előtt lehetséges.</p>
+    <p><strong>A foglalási kód egyben belépési link:</strong> <br>
+    <a href='https://khl.stud.vts.su.ac.rs/booking_view.php?code=E15BFD8E25'>https://khl.stud.vts.su.ac.rs/booking_view.php?code=E15BFD8E25</a></p>
+    
+------------------------------------------------------------
+
+[2026-07-09 21:50:43] TO: teacher1@khl.local
+SUBJECT: Sikeres órafoglalás - E15BFD8E25
+BODY:
+
+    <h2>Kedves Kovács Anna!</h2>
+    <p>Sikeresen lefoglaltad az órát.</p>
+    <ul>
+      <li><strong>Foglalási kód:</strong> E15BFD8E25</li>
+      <li><strong>Tanár:</strong> Teszt Diák (diák)</li>
+      <li><strong>Időpont:</strong> 2026-07-09T23:00</li>
+      <li><strong>Online terem:</strong> <a href='https://meet.jit.si/TutorBooking-E15BFD8E25'>https://meet.jit.si/TutorBooking-E15BFD8E25</a></li>
+    </ul>
+    <p>Lemondás legkésőbb 6 órával az óra előtt lehetséges.</p>
+    <p><strong>A foglalási kód egyben belépési link:</strong> <br>
+    <a href='https://khl.stud.vts.su.ac.rs/booking_view.php?code=E15BFD8E25'>https://khl.stud.vts.su.ac.rs/booking_view.php?code=E15BFD8E25</a></p>
+    
+------------------------------------------------------------
+
